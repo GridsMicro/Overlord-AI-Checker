@@ -1,0 +1,171 @@
+Initializing AudioManager...
+⚠️ Pygame is not available via import.
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound2.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound1.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound2.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound3.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
+Initializing AudioManager...
+✅ Pygame mixer init: (44100, -16, 2)
+✅ Loaded SFX 'move': /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/Crack.mp3
+⚠️ SFX file not found: sounds/capture.wav
+⚠️ SFX file not found: sounds/win.wav
+⚠️ SFX file not found: sounds/timeout.wav
+🎵 Playing BGM: /media/devg/Micro-SV/GitHub/GridsMicro/CHECKER/src/sound5.mp3
